@@ -39,9 +39,8 @@ export interface AppActivity {
 
 export interface CountryActivity {
   country: string;
-  flag: string;
+  code: string;
   percentage: number;
-  color: string;
 }
 
 export interface WebActivityItem {

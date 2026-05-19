@@ -19,7 +19,7 @@ export default function SectionHeader({
   dragHandleProps,
 }: Props) {
   return (
-    <div className="card flex items-center justify-between px-5 py-4 ]">
+    <div className="card flex items-center justify-between px-5 py-4">
       <div className="flex items-center gap-2.5">
         <span
           className="drag-handle text-[var(--color-text-muted)] hover:text-[var(--color-text-secondary)] transition-colors"

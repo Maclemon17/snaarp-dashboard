@@ -36,11 +36,11 @@ export const fileShareData: FileShareMonth[] = [
 ];
 
 export const countryActivity: CountryActivity[] = [
-  { country: 'United Kingdom', flag: '🇬🇧', percentage: 78, color: '#4f6ef7' },
-  { country: 'Nigeria', flag: '🇳🇬', percentage: 61, color: '#22c55e' },
-  { country: 'UAE', flag: '🇦🇪', percentage: 40, color: '#ef4444' },
-  { country: 'Canada', flag: '🇨🇦', percentage: 59, color: '#f59e0b' },
-  { country: 'United States of America', flag: '🇺🇸', percentage: 78, color: '#4f6ef7' },
+  { country: 'United Kingdom', code: 'gb', percentage: 78 },
+  { country: 'Nigeria', code: 'ng', percentage: 61 },
+  { country: 'UAE', code: 'ae', percentage: 40 },
+  { country: 'Canada', code: 'ca', percentage: 59 },
+  { country: 'United States of America', code: 'us', percentage: 78 },
 ];
 
 export const deviceStats = {

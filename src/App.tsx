@@ -22,7 +22,7 @@ import Topbar from './components/layout/Topbar';
 import SortableWidget from './components/shared/SortableWidget';
 
 import CloudNetworkWidget from './components/widgets/CloudNetworkWidget';
-import { FileSharingWidget, ActiveUsersWidget } from './components/widgets/FileSharingWidget';
+import FileSharingSection from './components/widgets/FileSharingSection';
 import DeviceManagementWidget from './components/widgets/DeviceManagementWidget';
 import ProductivityReportWidget from './components/widgets/ProductivityReportWidget';
 import OnlineUsersWidget from './components/widgets/OnlineUsersWidget';
@@ -44,10 +44,7 @@ function renderWidget(id: string, dragHandleProps: Record<string, unknown>) {
       return <CloudNetworkWidget dragHandleProps={dragHandleProps} />;
     case 'file-sharing':
       return (
-        <div className="grid grid-cols-1 xl:grid-cols-2 gap-5">
-          <FileSharingWidget dragHandleProps={dragHandleProps} />
-          <ActiveUsersWidget />
-        </div>
+       <FileSharingSection dragHandleProps={dragHandleProps} />
       );
     case 'device-management':
       return <DeviceManagementWidget dragHandleProps={dragHandleProps} />;
