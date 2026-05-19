@@ -170,7 +170,7 @@ function ActiveUsersCard() {
   );
 }
 
-export default function FileSharingSection({ dragHandleProps }: { dragHandleProps?: Record<string, unknown> }) {
+export default function FileSharingSection({ }: { dragHandleProps?: Record<string, unknown> }) {
   const [colOrder, setColOrder] = useState(['file-sharing', 'active-users']);
   const sensors = useSensors(useSensor(PointerSensor, { activationConstraint: { distance: 12 } }));
 
@@ -201,7 +201,7 @@ export default function FileSharingSection({ dragHandleProps }: { dragHandleProp
 }
 
 // CHANGED: kept as named exports so nothing downstream breaks
-export function FileSharingWidget({ dragHandleProps }: { dragHandleProps?: Record<string, unknown> }) {
+export function FileSharingWidget({ }: { dragHandleProps?: Record<string, unknown> }) {
   return <FileSharingCard />;
 }
 export function ActiveUsersWidget() {
